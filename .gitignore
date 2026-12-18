@@ -1,0 +1,6 @@
+.antigravity/
+.vscode/
+frontend/node_modules/
+frontend/.env
+
+k8s-mcp-backend/.venv/
